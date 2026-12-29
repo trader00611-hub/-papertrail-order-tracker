@@ -1,0 +1,6 @@
+{
+  "name": "PaperTrail",
+  "description": "Operations order-tracking console and customer status lookup for official document processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

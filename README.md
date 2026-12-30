@@ -12,6 +12,11 @@ npm run dev
 
 The server automatically initializes and idempotently seeds the SQLite database from `data/orders.json` on startup, using **Monday 11 January 2027** as today. To change that reference date in one place, update `DEFAULT_TODAY` in `src/shared/config.ts` or set the `PAPERTRAIL_TODAY` environment variable (`YYYY-MM-DD`).
 
+## Demo video
+
+- **Walkthrough (3–5 min):** _[Paste your Loom / YouTube / Google Drive link here after recording]_
+- Recording guide: see [`WALKTHROUGH.md`](./WALKTHROUGH.md).
+
 ## Choices made where rules or data were unclear
 
 - **Email normalization (`PT-1003`)**: Sample row `PT-1003` has `"Mei.Tanaka@Example.com "`. Emails are stored normalized (`trim().toLowerCase()`) for lookup and duplicate matching while keeping the original `raw_email` column for traceability.

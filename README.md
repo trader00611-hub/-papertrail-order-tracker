@@ -2,6 +2,8 @@
 
 Order-tracking console for the PaperTrail operations team and plain-English status lookup page for customers. Built with TypeScript, React, Express, SQLite (`better-sqlite3`), Zod, and Vitest.
 
+- **Live app:** https://ais-pre-pybedsrrtcwlkiojak7dxg-274569230580.asia-east1.run.app
+
 ## Run and test (3 commands)
 
 ```bash
